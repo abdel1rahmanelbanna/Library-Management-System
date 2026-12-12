@@ -6,13 +6,9 @@ Instructors: Dr. Shaimaa | Eng. Mohamed Saeed | Eng. Khaled Tarek
 
 1. TEAM INFORMATION
 -------------------
-- Team Leader: Abdelrahman Ahmed Riad Mohamed Elbanna
+- Student Name: Abdelrahman Ahmed Riad Mohamed Elbanna
 - Student ID: 25030534
 - Group: G16
-- Team Members:
-  1. [Member 2 Name] - ID: [ID] - Group: [Group]
-  2. [Member 3 Name] - ID: [ID] - Group: [Group]
-  3. [Member 4 Name] - ID: [ID] - Group: [Group]
 
 2. PROJECT DESCRIPTION
 ----------------------
@@ -41,5 +37,6 @@ Option B: Using GCC / G++ Terminal
 - README.txt                       (Project & Team Information)
 - LMS_Project_Documentation.pdf    (Project Report, Complexity & Test Cases)
 - LMS_Project_Presentation.pptx    (Project Presentation)
-- primavera/                       (Primavera P6 Schedule .xer & .pdf)
+- github_link.txt                  (Public GitHub Repository Link)
+- primavera.pdf                    (Primavera P6 Schedule)
 ====================================================================
